@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b12">
+  <title>My AI Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">✦ My AI Studio</div>
+    <span class="status">PERSONAL STUDIO</span>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <p class="eyebrow">YOUR CREATIVE SPACE</p>
+      <h1>Create videos with AI.</h1>
+      <p>Turn your imagination into cinematic videos.</p>
+    </section>
+
+    <section class="panel">
+      <h2>What would you like to create?</h2>
+
+      <div class="mode-grid">
+        <button class="mode active" data-mode="text">
+          ✍️ Text to Video
+        </button>
+        <button class="mode" data-mode="image">
+          🖼️ Image to Video
+        </button>
+      </div>
+
+      <label for="prompt">Describe your video</label>
+      <textarea id="prompt" placeholder="Describe your scene, characters, actions and dialogue..."></textarea>
+
+      <div id="uploadArea" hidden>
+        <label for="imageUpload">Upload reference image</label>
+        <input type="file" id="imageUpload" accept="image/*">
+      </div>
+
+      <div class="settings">
+        <div>
+          <label>Duration</label>
+          <div class="setting-value">15 seconds per generation</div>
+        </div>
+        <div>
+          <label>Final video</label>
+          <div class="setting-value">30 seconds (2 generations)</div>
+        </div>
+        <div>
+          <label>Format</label>
+          <div class="setting-value">9:16 Vertical</div>
+        </div>
+        <div>
+          <label>Voice</label>
+          <div class="setting-value">Hindi</div>
+        </div>
+      </div>
+
+      <button id="generateBtn" class="generate">
+        ✦ Generate Video
+      </button>
+
+      <p id="message">Your AI studio is ready to create.</p>
+    </section>
+
+    <section class="panel">
+      <h2>My Creations</h2>
+      <div id="gallery" class="gallery">
+        Your generated videos will appear here.
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
